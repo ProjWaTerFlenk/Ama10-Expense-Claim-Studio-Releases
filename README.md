@@ -4,7 +4,7 @@
 
 **아마란스10의 월별 경비청구를 돕는 Windows 프로그램입니다.** 청구할 달을 선택하면 법인카드 거래를 불러오고, 설정한 기준과 승인된 신청서를 바탕으로 지출정보와 증빙을 준비합니다.
 
-**[Windows 설치 파일 다운로드](https://github.com/ProjWaTerFlenk/Ama10-Expense-Claim-Studio-Releases/releases/latest)**
+**[Windows 설치 파일 다운로드](https://github.com/ProjWaTerFlenk/Ama10-Expense-Claim-Studio-Releases/releases/tag/v0.719)**
 
 ## 할 수 있는 일
 
@@ -21,7 +21,7 @@
 
 ## 설치와 업데이트
 
-1. 최신 릴리스의 **Assets**에서 파일 이름에 `Setup`이 들어간 EXE를 받아 설치합니다. ZIP을 쓰는 경우에는 파일 전체를 한 폴더에 풀고 `Amaranth10 Expense Claim Studio.exe`를 실행합니다. ZIP 실행 환경은 Windows 10/11 64비트, Node.js 20 이상, Microsoft Edge WebView2 Runtime입니다.
+1. [v0.71.9 릴리스](https://github.com/ProjWaTerFlenk/Ama10-Expense-Claim-Studio-Releases/releases/tag/v0.719)의 **Assets**에서 `Amaranth10-Expense-Claim-Studio-Setup-0.71.9.exe`를 받아 설치합니다. 설치한 뒤 켜면 최신 버전으로 업데이트됩니다. ZIP을 쓰는 경우에는 [최신 릴리스](https://github.com/ProjWaTerFlenk/Ama10-Expense-Claim-Studio-Releases/releases/latest)의 ZIP을 받아 파일 전체를 한 폴더에 풀고 `Amaranth10 Expense Claim Studio.exe`를 실행합니다. ZIP 실행 환경은 Windows 10/11 64비트, Node.js 20 이상, Microsoft Edge WebView2 Runtime입니다.
 2. 아마란스10 계정으로 로그인합니다. 프로그램 상단의 **사용 가이드**에서 카드 조회부터 청구까지 화면별로 확인할 수 있습니다.
 3. 새 버전이 나오면 상단의 **Update** 버튼으로 파일 검증과 설치를 진행합니다.
 
