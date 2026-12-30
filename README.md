@@ -55,10 +55,12 @@
 
 ## 사용 순서
 
-```mermaid
-flowchart LR
-    A[로그인<br>QR 인증] --> B[청구할 달 선택] --> C[카드내역<br>불러오기] --> D[표 확인<br>필요한 곳 수정] --> E[실행<br>지출정보 등록] --> F[청구하기]
-```
+<a href="./assets/flow-light.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.png">
+  <img src="./assets/flow-light.png" alt="로그인(QR 인증), 달 선택, 카드내역 불러오기, 확인하고 필요한 곳 수정, 실행(지출정보 등록), 청구하기(최종 제출) 순서" width="100%">
+</picture>
+</a>
 
 **실행**은 용도·금액·증빙을 그룹웨어에 등록하는 단계이고, 최종 제출은 사용자가 **청구하기**를 눌러야 진행됩니다.
 
